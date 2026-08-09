@@ -1,2 +1,2 @@
-# Collection-of-available-IPTV-channels-m3u
-Actual IPTV playlists 
+# Free IPTV playlist
+Collection of available IPTV channels / m3u8
